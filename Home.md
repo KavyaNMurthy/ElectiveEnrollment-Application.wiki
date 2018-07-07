@@ -19,3 +19,4 @@ Welcome to the ElectiveEnrollment-Application wiki!
 
 
 ![file:///C:/Users/Kavya%20N/Pictures/Screenshots/Screenshot%20(2).png]
+(file:///C:/Users/Kavya%20N/Pictures/Screenshots/Screenshot%20(2).png)
