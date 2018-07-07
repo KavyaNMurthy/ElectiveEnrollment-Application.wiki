@@ -16,7 +16,3 @@ Welcome to the ElectiveEnrollment-Application wiki!
 
 -> And the results are represented using Charts and Tables.
 
-
-
-![file:///C:/Users/Kavya%20N/Pictures/Screenshots/Screenshot%20(2).png]
-(file:///C:/Users/Kavya%20N/Pictures/Screenshots/Screenshot%20(2).png)
